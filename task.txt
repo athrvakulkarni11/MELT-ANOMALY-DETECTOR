@@ -1,0 +1,48 @@
+Assessment – Anomaly Detection &amp; Candidate
+Generation
+Scope
+ Build a service to detect anomalies from synthetic MELT data.
+
+ Implement candidate root cause generation using ML + LLM integration.
+
+ Work only with synthetic data (no real logs).
+
+Instructions
+1. Generate synthetic MELT datasets (logs with errors, metrics with spikes, traces with
+missing spans, events with noise).
+
+2. Implement anomaly detection using at least:
+
+o Isolation Forest
+
+o One-Class SVM
+
+o LSTM Autoencoder
+
+o Simple statistical thresholds (z-score, moving averages).
+
+3. Build a candidate generation pipeline:
+o Use LLM (Bedrock/OpenAI) with metadata only, not raw logs.
+
+o Parse responses into structured JSON.
+
+4. Implement an SQS FIFO or queue system to simulate event flow.
+
+Expectations
+ Python preferred; Dockerize the service.
+
+ Must handle 1GB synthetic dataset locally.
+
+ Document model evaluation (precision/recall).
+
+ Focus on speed, memory efficiency, monitoring metrics.
+ Readme file with detailed implementation and development details.
+
+Acceptance Criteria
+ At least 3 anomalies correctly detected from synthetic dataset.
+
+ Candidate root causes generated with structured JSON output.
+
+ Service runs in &lt;5 min for 1GB dataset.
+
+No raw data sent to LLM — only metadata.

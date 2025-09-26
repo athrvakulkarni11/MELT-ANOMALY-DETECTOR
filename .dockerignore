@@ -1,0 +1,53 @@
+# VCS
+.git
+.git/*
+.gitignore
+
+# Python caches and envs
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.venv/
+venv/
+env/
+.mypy_cache/
+.pytest_cache/
+.tox/
+
+# Build/test artifacts
+build/
+dist/
+.coverage
+htmlcov/
+.coverage.*
+*.log
+logs/
+outputs/
+work/
+.tmp/
+.temp/
+
+# Large data dirs
+/data/
+/datasets/
+/cache/
+.cache/
+
+# Node (if present)
+node_modules/
+
+# IDE/editor
+.vscode/
+.idea/
+*.swp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Not needed in image
+*.ipynb_checkpoints/
+**/*.ipynb_checkpoints/
